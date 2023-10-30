@@ -7,7 +7,7 @@ form을 사용할때 input이 여러개로 늘어날때 state도 늘어나고 �
 ## 1. 프로젝트 코드 리뷰
 
 <figure>
-    <img src="src/images/todolist_hompage.png">
+    <img width="1031" alt="todolist_hompage" src="https://github.com/sheepdog13/react-todo/assets/112137282/08d0286c-359f-4ec4-807e-3643578f0797">
 </figure>
 
 ```javascript
@@ -81,7 +81,7 @@ react-hook-form에서 제공하는 여러가지 hook 중 1개인 useForm에 그
 console.log(register("toDo")) 의 결과값
 
 <figure>
-    <img src="src/images/register.png">
+    <img width="330" alt="register" src="https://github.com/sheepdog13/react-todo/assets/112137282/0d3e4e21-caaf-4d2b-b369-4be5a7deccbb">
 </figure>
 
 위 코드를 간단하게 설명하면 ... 문법을 통하여 register 함수의 결과값 name, onChange, onBlur, ref를 input element에 손쉽게 넣어준 것입니다.
